@@ -24,7 +24,7 @@
 - 📖 **conversations-with-god-skill** —— 《与神对话》全五卷，蒸馏成 20 个能直接跑的 skill
 - 🔮 **sihe-paipan** —— 八字 + 紫微 + 奇门 + 六爻，一个时间四盘齐排、交叉验证
 - 📈 **DestinyMatrix** —— 把命理走势画成 K 线，主要给自己看
-- 📰 **daily-finance-digest** —— 财经要闻自动翻译加归档，工作日早上的例行工具
+- 🧪 **ai-review-portfolio** —— 35 篇 AI 产品评测，覆盖 20+ 款产品，只写实测过的
 - ⚙️ **governance-circuit** —— 给 AI skill 装治理电路：契约、路由、证据、审查
 - 🩺 **jev-disk-mvp** —— 只读磁盘体检 —— 给每个文件夹打个「删不删」的判断加把握度，它敢说自己哪几处看不准，而且一个文件都不动
 - 🔯 **dualring-365** —— 一年 365 天，一天一张双环合参盘（八字 + 紫微 + 奇门 + 黄历），离线算完压成一个 HTML
