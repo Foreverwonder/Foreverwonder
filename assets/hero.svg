@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="55%" stop-color="#1e1b4b"/>
-      <stop offset="100%" stop-color="#312e81"/>
+      <stop offset="0%" stop-color="#faf9f5"/>
+      <stop offset="100%" stop-color="#f3efe6"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="340" rx="18" fill="url(#g)"/>
-  <circle cx="1050" cy="60" r="160" fill="#818cf8" opacity="0.11"/>
-  <circle cx="150" cy="310" r="120" fill="#f472b6" opacity="0.09"/>
-  <text x="60" y="78" font-size="50" font-weight="800" fill="#e2e8f0">Hi，我是 <tspan fill="#f472b6">Foreverwonder</tspan> 👋</text>
-  <text x="62" y="116" font-size="20" fill="#94a3b8">一个在 AI 时代什么都想试试的人 —— 白天摸鱼，晚上折腾 AI</text>
-  <text x="120" y="172" font-size="36" font-weight="800" fill="#818cf8" text-anchor="middle">54</text><text x="120" y="196" font-size="13" fill="#94a3b8" text-anchor="middle">公开仓库</text>
-  <text x="360" y="172" font-size="36" font-weight="800" fill="#818cf8" text-anchor="middle">44</text><text x="360" y="196" font-size="13" fill="#94a3b8" text-anchor="middle">自建项目</text>
-  <text x="600" y="172" font-size="36" font-weight="800" fill="#22d3ee" text-anchor="middle">6</text><text x="600" y="196" font-size="13" fill="#94a3b8" text-anchor="middle">新开源 Skill 仓</text>
-  <text x="840" y="172" font-size="36" font-weight="800" fill="#818cf8" text-anchor="middle">149</text><text x="840" y="196" font-size="13" fill="#94a3b8" text-anchor="middle">本地 AI 项目</text>
-  <text x="1080" y="172" font-size="36" font-weight="800" fill="#818cf8" text-anchor="middle">2020</text><text x="1080" y="196" font-size="13" fill="#94a3b8" text-anchor="middle">入坑年份</text>
-  <text x="60" y="248" font-size="15" fill="#94a3b8">这两年主要玩的：AI Agent · 编程工具 · 命理玄学 · 视频音频 · 量化研究 · 写作工程</text>
-  <rect x="48" y="272" width="186" height="40" rx="20" fill="#1e293b" stroke="#22d3ee"/><text x="141" y="297" font-size="13.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">六爻四派双环盘</text>
-  <rect x="246" y="272" width="186" height="40" rx="20" fill="#1e293b" stroke="#38bdf8"/><text x="339" y="297" font-size="13.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">B 站下载 Skill</text>
-  <rect x="444" y="272" width="186" height="40" rx="20" fill="#1e293b" stroke="#f472b6"/><text x="537" y="297" font-size="13.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">写作风格蒸馏框架</text>
-  <rect x="642" y="272" width="176" height="40" rx="20" fill="#1e293b" stroke="#fbbf24"/><text x="730" y="297" font-size="13.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">零 API 财经早报</text>
-  <rect x="830" y="272" width="176" height="40" rx="20" fill="#1e293b" stroke="#a78bfa"/><text x="918" y="297" font-size="13.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">长直播转文档</text>
-  <text x="1152" y="297" font-size="13" fill="#64748b" text-anchor="end">2026-12 更新</text>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="16" fill="url(#g)" stroke="#e2ddd3" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="5" rx="2.5" fill="#0f766e" opacity="0.85"/>
+  <circle cx="1060" cy="70" r="150" fill="#e6f4f1" opacity="0.7"/>
+  <circle cx="140" cy="310" r="110" fill="#fef3e2" opacity="0.7"/>
+  <text x="60" y="78" font-size="48" font-weight="800" fill="#1c1917">Hi，我是 <tspan fill="#c2410c">Foreverwonder</tspan> 👋</text>
+  <text x="62" y="116" font-size="19" fill="#57534e">一个在 AI 时代什么都想试试的人 —— 白天摸鱼，晚上折腾 AI</text>
+  <text x="120" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">54</text><text x="120" y="196" font-size="13" fill="#78716c" text-anchor="middle">公开仓库</text>
+  <text x="360" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">44</text><text x="360" y="196" font-size="13" fill="#78716c" text-anchor="middle">自建项目</text>
+  <text x="600" y="172" font-size="36" font-weight="800" fill="#0f766e" text-anchor="middle">6</text><text x="600" y="196" font-size="13" fill="#78716c" text-anchor="middle">新开源 Skill 仓</text>
+  <text x="840" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">149</text><text x="840" y="196" font-size="13" fill="#78716c" text-anchor="middle">本地 AI 项目</text>
+  <text x="1080" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">2020</text><text x="1080" y="196" font-size="13" fill="#78716c" text-anchor="middle">入坑年份</text>
+  <text x="60" y="246" font-size="14.5" fill="#57534e">把原本需要极高人力或专业门槛的事，变成普通人发给 AI 就能直接用上的顺手工具</text>
+  <rect x="48" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#0f766e"/><text x="136" y="294" font-size="13" fill="#0f766e" text-anchor="middle" font-weight="700">六爻四派双环盘</text>
+  <rect x="236" y="270" width="166" height="38" rx="19" fill="#ffffff" stroke="#1d4ed8"/><text x="319" y="294" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="700">B 站下载 Skill</text>
+  <rect x="414" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#be123c"/><text x="502" y="294" font-size="13" fill="#be123c" text-anchor="middle" font-weight="700">写作风格蒸馏框架</text>
+  <rect x="602" y="270" width="166" height="38" rx="19" fill="#ffffff" stroke="#b45309"/><text x="685" y="294" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">零 API 财经早报</text>
+  <rect x="780" y="270" width="156" height="38" rx="19" fill="#ffffff" stroke="#6d28d9"/><text x="858" y="294" font-size="13" fill="#6d28d9" text-anchor="middle" font-weight="700">长直播转文档</text>
+  <text x="1152" y="294" font-size="12.5" fill="#78716c" text-anchor="end">2026-12 更新</text>
 </svg>

@@ -20,7 +20,7 @@
 
 <img src="assets/ai-skills-suite.svg" width="100%" alt="AI Agent 开源技能套件"/>
 
-把平时打磨顺手、觉得其他 AI Agent 和开发者也会刚需的工具，全部脱敏整理成了独立的 **MIT 开源版**：
+一个老师傅一辈子往往只能专精一门手艺，普通人也没有时间每天手工排盘、扒几小时视频字幕、听完 5 小时直播或刷遍海外财经——但 **AI 算力无限、不怕枯燥**。我把这些亲手跑通的工具脱敏整理成独立的 **MIT 开源版**，哪怕不会写代码，直接把仓库链接发给你的 AI 助手也能用上：
 
 - 🔮 **[liuyao-dualring-skills](https://github.com/Foreverwonder/liuyao-dualring-skills)** —— 六爻与四派合参 6 件套 ＋ 零依赖交互双环 SVG 看板（[在线体验](https://foreverwonder.github.io/liuyao-dualring-skills/)）
 - 🎬 **[bili-dl-oss](https://github.com/Foreverwonder/bili-dl-oss)** —— Python 净室复刻 B 站视频与 AI/CC 字幕下载 CLI / Skill（`--json`、194 例离线测试）
