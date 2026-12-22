@@ -16,6 +16,19 @@
 
 **小实验一堆，偶尔憋个大的。**
 
+## 🤖 AI Agent 开源技能套件（2026-12 上新）
+
+<img src="assets/ai-skills-suite.svg" width="100%" alt="AI Agent 开源技能套件"/>
+
+把平时打磨顺手、觉得其他 AI Agent 和开发者也会刚需的工具，全部脱敏整理成了独立的 **MIT 开源版**：
+
+- 🔮 **[liuyao-dualring-skills](https://github.com/Foreverwonder/liuyao-dualring-skills)** —— 六爻与四派合参 6 件套 ＋ 零依赖交互双环 SVG 看板（[在线体验](https://foreverwonder.github.io/liuyao-dualring-skills/)）
+- 🎬 **[bili-dl-oss](https://github.com/Foreverwonder/bili-dl-oss)** —— Python 净室复刻 B 站视频与 AI/CC 字幕下载 CLI / Skill（`--json`、194 例离线测试）
+- ✍️ **[style-distill-kit](https://github.com/Foreverwonder/style-distill-kit)** —— 改稿对照风格蒸馏、L3 零编造槽位、可配置 Linter 与零泄漏 A/B 双盲评测框架
+- 📰 **[ai-finance-digest-skill](https://github.com/Foreverwonder/ai-finance-digest-skill)** —— 零 API Key 全球财经与 AI 要闻抓取、双语客观标注与卡片式早报（[在线体验](https://foreverwonder.github.io/ai-finance-digest-skill/)）
+- 🎙️ **[livestream-to-markdown-skill](https://github.com/Foreverwonder/livestream-to-markdown-skill)** —— 2–6 小时多人直播/播客转逐人结构化 Markdown ＋ `gapcheck.py` 漏窗补转
+- 📈 **[akshare-quant-oss](https://github.com/Foreverwonder/akshare-quant-oss)** —— AKShare A 股量化选股、回测、T+1/涨跌停风控与模拟盘框架
+
 ## 🚀 精选项目
 
 <img src="assets/projects.svg" width="100%" alt="精选项目"/>
@@ -42,8 +55,8 @@
 
 | 维度 | 数字 |
 |---|---|
-| 公开仓库 | 41 个（其中自建 31 个）|
-| 私有仓库 | 16 个 |
+| 公开仓库 | 54 个（其中自建 44 个）|
+| 私有仓库 | 23 个 |
 | 自建项目获星 | 6 星 · 1 fork |
 | 本地 AI 项目 | 149 个 · 13.6 GB · 4.95 万文件 |
 | 第一行代码进 GitHub | 2020 年 1 月 |
