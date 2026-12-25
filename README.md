@@ -27,6 +27,7 @@
 - 🔮 **[liuyao-dualring-skills](https://github.com/Foreverwonder/liuyao-dualring-skills)** —— 六爻与四派合参 6 件套 ＋ 零依赖交互双环 SVG 看板（[在线体验](https://foreverwonder.github.io/liuyao-dualring-skills/)）
 - 🎬 **[bili-dl-oss](https://github.com/Foreverwonder/bili-dl-oss)** —— Python 净室复刻 B 站视频与 AI/CC 字幕下载 CLI / Skill（`--json`、194 例离线测试）
 - ✍️ **[style-distill-kit](https://github.com/Foreverwonder/style-distill-kit)** —— 改稿对照风格蒸馏、L3 零编造槽位、可配置 Linter 与零泄漏 A/B 双盲评测框架
+- 📝 **[wechat-article-craft](https://github.com/Foreverwonder/wechat-article-craft)** —— 科技 / AI 实测撰稿与精准去 AI 味工作流：选题核验、文风校准与自动化质检
 - 📰 **[ai-finance-digest-skill](https://github.com/Foreverwonder/ai-finance-digest-skill)** —— 零 API Key 全球财经与 AI 要闻抓取、双语客观标注与卡片式早报（[在线体验](https://foreverwonder.github.io/ai-finance-digest-skill/)）
 - 🎙️ **[livestream-to-markdown-skill](https://github.com/Foreverwonder/livestream-to-markdown-skill)** —— 2–6 小时多人直播/播客转逐人结构化 Markdown ＋ `gapcheck.py` 漏窗补转
 - 📈 **[akshare-quant-oss](https://github.com/Foreverwonder/akshare-quant-oss)** —— AKShare A 股量化选股、回测、T+1 / 涨跌停风控与模拟盘框架
@@ -41,7 +42,7 @@
 - 📖 **[conversations-with-god-skill](https://github.com/Foreverwonder/conversations-with-god-skill)** —— 《与神对话》全五卷蒸馏成 20 个可执行 Skill，忠实原著结构
 - 🔮 **[sihe-paipan](https://github.com/Foreverwonder/sihe-paipan)** —— 八字 + 紫微 + 奇门 + 六爻，同一时间四盘齐排、交叉验证
 - 🎭 **[archetype-blind-evolution](https://github.com/Foreverwonder/archetype-blind-evolution)** —— 反巴纳姆多模态对抗盲测：6 候选迭代验证审美与表达
-- 🧪 **[ai-review-portfolio](https://github.com/Foreverwonder/ai-review-portfolio)** —— 35 份 AI 产品深度评测（10.8 万字 · 684 张实测截图 · 20+ 款产品），只写亲手跑过的
+- 🧪 **[ai-review-portfolio](https://github.com/Foreverwonder/ai-review-portfolio)** —— 35 份 AI 产品深度评测（12 家厂商 · 119 个实测场景抽象矩阵 · 10.8 万字），只写亲手跑过的
 - ⚙️ **[governance-circuit](https://github.com/Foreverwonder/governance-circuit)** —— 给 AI Skill 装治理电路：契约、路由、证据、审查
 - 🩺 **[jev-disk-mvp](https://github.com/Foreverwonder/jev-disk-mvp)** —— 只读磁盘体检：给每个文件夹打「删不删」的判断与置信度，也敢承认哪里看不准
 - 🔯 **[dualring-365](https://github.com/Foreverwonder/dualring-365)** —— 一年 365 天，一天一张双环合参盘，离线算完压成单文件 HTML
