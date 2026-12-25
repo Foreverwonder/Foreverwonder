@@ -6,9 +6,7 @@
 
 ## 🧭 这两年我在玩什么
 
-2024 年踩了踩水，2025 年下半年开始正式上头，然后就没停下来过。D 盘那个 AI 项目文件夹，现在攒了 **149 个项目、13.6 GB、4.95 万个文件**——我又翻了一遍，把那份数据画像整个更新了：
-
-👉 **[AI_Projects 探险手记](https://foreverwonder.github.io/ai-projects-exploration/)**（在线可看）
+2024 年踩了踩水，2025 年下半年开始正式上头，然后就没停下来过。D 盘那个 AI 项目文件夹，已经攒了 **149 个项目、13.6 GB、4.95 万个文件**——翻完整个整理了一遍，顺手把公开仓库也做了一轮脱敏与精简。
 
 <img src="assets/timeline.svg" width="100%" alt="两年时间线"/>
 
@@ -33,14 +31,13 @@
 
 <img src="assets/projects.svg" width="100%" alt="精选项目"/>
 
-- 🧭 **ai-projects-exploration** —— 两年 149 个 AI 项目的数据画像，只读扫出来再画成图
 - 📖 **conversations-with-god-skill** —— 《与神对话》全五卷，蒸馏成 20 个能直接跑的 skill
 - 🔮 **sihe-paipan** —— 八字 + 紫微 + 奇门 + 六爻，一个时间四盘齐排、交叉验证
-- 📈 **DestinyMatrix** —— 把命理走势画成 K 线，主要给自己看
 - 🧪 **ai-review-portfolio** —— 35 篇 AI 产品评测，覆盖 20+ 款产品，只写实测过的
 - ⚙️ **governance-circuit** —— 给 AI skill 装治理电路：契约、路由、证据、审查
 - 🩺 **jev-disk-mvp** —— 只读磁盘体检 —— 给每个文件夹打个「删不删」的判断加把握度，它敢说自己哪几处看不准，而且一个文件都不动
 - 🔯 **dualring-365** —— 一年 365 天，一天一张双环合参盘（八字 + 紫微 + 奇门 + 黄历），离线算完压成一个 HTML
+- 🎙️ **[voice-changer-experiment-log](https://github.com/Foreverwonder/voice-changer-experiment-log)** —— 手游实时 AI 变声实验沉淀：纯 DSP vs Seed-VC vs 核显 RVC 三阶段实测、局限性与止损复盘
 
 另外还有几个私有仓库，涉及个人数据，就不放出来了。
 
@@ -55,8 +52,8 @@
 
 | 维度 | 数字 |
 |---|---|
-| 公开仓库 | 54 个（其中自建 44 个）|
-| 私有仓库 | 23 个 |
+| 公开仓库 | 35 个（其中自建 25 个）|
+| 私有仓库 | 45 个 |
 | 自建项目获星 | 6 星 · 1 fork |
 | 本地 AI 项目 | 149 个 · 13.6 GB · 4.95 万文件 |
 | 第一行代码进 GitHub | 2020 年 1 月 |
