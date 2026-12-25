@@ -10,13 +10,13 @@
   <circle cx="1060" cy="70" r="150" fill="#e6f4f1" opacity="0.7"/>
   <circle cx="140" cy="310" r="110" fill="#fef3e2" opacity="0.7"/>
   <text x="60" y="78" font-size="48" font-weight="800" fill="#1c1917">Hi，我是 <tspan fill="#c2410c">Foreverwonder</tspan> 👋</text>
-  <text x="62" y="116" font-size="19" fill="#57534e">一个在 AI 时代什么都想试试的人 —— 白天摸鱼，晚上折腾 AI</text>
-  <text x="120" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">54</text><text x="120" y="196" font-size="13" fill="#78716c" text-anchor="middle">公开仓库</text>
-  <text x="360" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">44</text><text x="360" y="196" font-size="13" fill="#78716c" text-anchor="middle">自建项目</text>
-  <text x="600" y="172" font-size="36" font-weight="800" fill="#0f766e" text-anchor="middle">6</text><text x="600" y="196" font-size="13" fill="#78716c" text-anchor="middle">新开源 Skill 仓</text>
-  <text x="840" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">149</text><text x="840" y="196" font-size="13" fill="#78716c" text-anchor="middle">本地 AI 项目</text>
+  <text x="62" y="116" font-size="19" fill="#57534e">INTP · 独立实验者 —— 小实验一堆，偶尔憋个大的</text>
+  <text x="120" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">25</text><text x="120" y="196" font-size="13" fill="#78716c" text-anchor="middle">精选公开仓</text>
+  <text x="360" y="172" font-size="36" font-weight="800" fill="#0f766e" text-anchor="middle">6</text><text x="360" y="196" font-size="13" fill="#78716c" text-anchor="middle">开源 Skill 套件</text>
+  <text x="600" y="172" font-size="36" font-weight="800" fill="#c2410c" text-anchor="middle">35</text><text x="600" y="196" font-size="13" fill="#78716c" text-anchor="middle">篇深度 AI 实测</text>
+  <text x="840" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">149+</text><text x="840" y="196" font-size="13" fill="#78716c" text-anchor="middle">累计本地实验</text>
   <text x="1080" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">2020</text><text x="1080" y="196" font-size="13" fill="#78716c" text-anchor="middle">入坑年份</text>
-  <text x="60" y="246" font-size="14.5" fill="#57534e">把原本需要极高人力或专业门槛的事，变成普通人发给 AI 就能直接用上的顺手工具</text>
+  <text x="60" y="246" font-size="14.5" fill="#57534e">给模糊的世界建立可验证的结构 —— 跑得通就开源成顺手工具，跑不通就诚实写清边界</text>
   <rect x="48" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#0f766e"/><text x="136" y="294" font-size="13" fill="#0f766e" text-anchor="middle" font-weight="700">六爻四派双环盘</text>
   <rect x="236" y="270" width="166" height="38" rx="19" fill="#ffffff" stroke="#1d4ed8"/><text x="319" y="294" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="700">B 站下载 Skill</text>
   <rect x="414" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#be123c"/><text x="502" y="294" font-size="13" fill="#be123c" text-anchor="middle" font-weight="700">写作风格蒸馏框架</text>
