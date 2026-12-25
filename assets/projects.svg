@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="726" viewBox="0 0 1200 726" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
   <rect x="0.5" y="0.5" width="1199" height="725" rx="16" fill="#faf9f5" stroke="#e2ddd3" stroke-width="1"/>
-  
+
   <rect x="36" y="26" width="548" height="150" rx="14" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
-  <text x="64" y="78" font-size="26">🧭</text>
-  <text x="106" y="78" font-size="19" font-weight="700" fill="#1c1917">ai-projects-exploration</text>
-  <text x="64" y="118" font-size="14.5" fill="#57534e">两年 149 个 AI 项目的数据画像，只读扫出来再画成图</text>
-  <text x="64" y="152" font-size="12.5" fill="#0f766e">→ github.com/Foreverwonder/ai-projects-exploration</text>
+  <text x="64" y="78" font-size="26">🎙️</text>
+  <text x="106" y="78" font-size="19" font-weight="700" fill="#1c1917">voice-changer-experiment-log</text>
+  <text x="64" y="118" font-size="14.5" fill="#57534e">纯 DSP vs 语义级 AI vs 核显 RVC：亲耳实测后理性止损</text>
+  <text x="64" y="152" font-size="12.5" fill="#0f766e">→ github.com/Foreverwonder/voice-changer-experiment-log</text>
 
   <rect x="616" y="26" width="548" height="150" rx="14" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
   <text x="644" y="78" font-size="26">📖</text>
@@ -20,10 +20,10 @@
   <text x="64" y="326" font-size="12.5" fill="#0f766e">→ github.com/Foreverwonder/sihe-paipan</text>
 
   <rect x="616" y="200" width="548" height="150" rx="14" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
-  <text x="644" y="252" font-size="26">📈</text>
-  <text x="686" y="252" font-size="19" font-weight="700" fill="#1c1917">DestinyMatrix</text>
-  <text x="644" y="292" font-size="14.5" fill="#57534e">人生 K 线图 —— 把命理走势画成一只股票的走势</text>
-  <text x="644" y="326" font-size="12.5" fill="#0f766e">→ github.com/Foreverwonder/DestinyMatrix</text>
+  <text x="644" y="252" font-size="26">🎭</text>
+  <text x="686" y="252" font-size="19" font-weight="700" fill="#1c1917">archetype-blind-evolution</text>
+  <text x="644" y="292" font-size="14.5" fill="#57534e">反巴纳姆多模态对抗盲测：6 候选迭代验证审美与表达</text>
+  <text x="644" y="326" font-size="12.5" fill="#0f766e">→ github.com/Foreverwonder/archetype-blind-evolution</text>
 
   <rect x="36" y="374" width="548" height="150" rx="14" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
   <text x="64" y="426" font-size="26">🧪</text>
