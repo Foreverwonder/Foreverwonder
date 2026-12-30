@@ -1,26 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#faf9f5"/>
-      <stop offset="100%" stop-color="#f3efe6"/>
+      <stop offset="100%" stop-color="#f2eee4"/>
     </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="14"/>
+    </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="1199" height="339" rx="16" fill="url(#g)" stroke="#e2ddd3" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="1199" height="5" rx="2.5" fill="#0f766e" opacity="0.85"/>
-  <circle cx="1060" cy="70" r="150" fill="#e6f4f1" opacity="0.7"/>
-  <circle cx="140" cy="310" r="110" fill="#fef3e2" opacity="0.7"/>
-  <text x="60" y="78" font-size="48" font-weight="800" fill="#1c1917">Hi，我是 <tspan fill="#c2410c">Foreverwonder</tspan> 👋</text>
-  <text x="62" y="116" font-size="19" fill="#57534e">INTP · 独立实验者 —— 小实验一堆，偶尔憋个大的</text>
-  <text x="120" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">25</text><text x="120" y="196" font-size="13" fill="#78716c" text-anchor="middle">精选公开仓</text>
-  <text x="360" y="172" font-size="36" font-weight="800" fill="#0f766e" text-anchor="middle">6</text><text x="360" y="196" font-size="13" fill="#78716c" text-anchor="middle">开源 Skill 套件</text>
-  <text x="600" y="172" font-size="36" font-weight="800" fill="#c2410c" text-anchor="middle">35</text><text x="600" y="196" font-size="13" fill="#78716c" text-anchor="middle">篇深度 AI 实测</text>
-  <text x="840" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">149+</text><text x="840" y="196" font-size="13" fill="#78716c" text-anchor="middle">累计本地实验</text>
-  <text x="1080" y="172" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">2020</text><text x="1080" y="196" font-size="13" fill="#78716c" text-anchor="middle">入坑年份</text>
-  <text x="60" y="246" font-size="14.5" fill="#57534e">给模糊的世界建立可验证的结构 —— 跑得通就开源成顺手工具，跑不通就诚实写清边界</text>
-  <rect x="48" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#0f766e"/><text x="136" y="294" font-size="13" fill="#0f766e" text-anchor="middle" font-weight="700">六爻四派双环盘</text>
-  <rect x="236" y="270" width="166" height="38" rx="19" fill="#ffffff" stroke="#1d4ed8"/><text x="319" y="294" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="700">B 站下载 Skill</text>
-  <rect x="414" y="270" width="176" height="38" rx="19" fill="#ffffff" stroke="#be123c"/><text x="502" y="294" font-size="13" fill="#be123c" text-anchor="middle" font-weight="700">写作风格蒸馏框架</text>
-  <rect x="602" y="270" width="166" height="38" rx="19" fill="#ffffff" stroke="#b45309"/><text x="685" y="294" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700">零 API 财经早报</text>
-  <rect x="780" y="270" width="156" height="38" rx="19" fill="#ffffff" stroke="#6d28d9"/><text x="858" y="294" font-size="13" fill="#6d28d9" text-anchor="middle" font-weight="700">长直播转文档</text>
-  <text x="1152" y="294" font-size="12.5" fill="#78716c" text-anchor="end">2026-12 更新</text>
+
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="url(#paper)" stroke="#ded8ca" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="4" rx="2" fill="#0f766e" opacity="0.82"/>
+
+  <!-- Subtle concentric dual-ring & axis linework (engineering circuit x divination ring) -->
+  <g clip-path="url(#cardClip)" fill="none" stroke-linecap="round">
+    <circle cx="1065" cy="148" r="196" stroke="#0f766e" stroke-width="1" opacity="0.09"/>
+    <circle cx="1065" cy="148" r="150" stroke="#1c1917" stroke-width="0.9" stroke-dasharray="4 6" opacity="0.11"/>
+    <circle cx="1065" cy="148" r="106" stroke="#c2410c" stroke-width="1" opacity="0.11"/>
+    <circle cx="1065" cy="148" r="64" stroke="#0f766e" stroke-width="0.9" stroke-dasharray="2 5" opacity="0.13"/>
+    <line x1="840" y1="148" x2="1200" y2="148" stroke="#1c1917" stroke-width="0.7" opacity="0.06"/>
+    <line x1="1065" y1="0" x2="1065" y2="300" stroke="#1c1917" stroke-width="0.7" opacity="0.06"/>
+    <line x1="926" y1="9" x2="1200" y2="283" stroke="#1c1917" stroke-width="0.6" opacity="0.05"/>
+    <line x1="1200" y1="13" x2="926" y2="287" stroke="#1c1917" stroke-width="0.6" opacity="0.05"/>
+    <circle cx="1065" cy="42" r="2.8" fill="#c2410c" opacity="0.28"/>
+    <circle cx="1171" cy="148" r="2.8" fill="#0f766e" opacity="0.28"/>
+    <circle cx="959" cy="148" r="2.5" fill="#1c1917" opacity="0.18"/>
+    <circle cx="1065" cy="254" r="2.5" fill="#c2410c" opacity="0.22"/>
+    <circle cx="1065" cy="148" r="4" fill="#c2410c" opacity="0.18"/>
+  </g>
+
+  <!-- Title & vermilion geometric seal -->
+  <text x="64" y="78" font-size="42" font-weight="750" fill="#1c1917" letter-spacing="-0.5">Forever <tspan fill="#c2410c">Wander</tspan></text>
+  <rect x="412" y="48" width="26" height="26" rx="3" fill="none" stroke="#c2410c" stroke-width="1.6" opacity="0.88"/>
+  <rect x="416" y="52" width="18" height="18" rx="1.5" fill="#c2410c" opacity="0.10"/>
+  <text x="425" y="66.5" font-size="13.5" font-weight="700" fill="#c2410c" text-anchor="middle" opacity="0.92">易</text>
+
+  <text x="66" y="114" font-size="17" fill="#57534e" letter-spacing="0.2">INTP · AI Agent 工程化与实证评测  ×  东西方术数离线工具</text>
+
+  <!-- Subtle rule -->
+  <line x1="64" y1="138" x2="940" y2="138" stroke="#ded8ca" stroke-width="1"/>
+
+  <!-- 4 verified metrics -->
+  <g text-anchor="middle">
+    <text x="148" y="190" font-size="34" font-weight="750" fill="#1c1917">27</text>
+    <text x="148" y="216" font-size="13" fill="#78716c">原创公开仓库</text>
+
+    <line x1="274" y1="164" x2="274" y2="218" stroke="#e4dfd3" stroke-width="1"/>
+
+    <text x="412" y="190" font-size="32" font-weight="750" fill="#0f766e">24 篇 · 97 案</text>
+    <text x="412" y="216" font-size="13" fill="#78716c">可溯源 AI 产品实测</text>
+
+    <line x1="556" y1="164" x2="556" y2="218" stroke="#e4dfd3" stroke-width="1"/>
+
+    <text x="676" y="190" font-size="34" font-weight="750" fill="#c2410c">48 项</text>
+    <text x="676" y="216" font-size="13" fill="#78716c">本地离线术数引擎</text>
+
+    <line x1="794" y1="164" x2="794" y2="218" stroke="#e4dfd3" stroke-width="1"/>
+
+    <text x="898" y="190" font-size="34" font-weight="750" fill="#1c1917">194+</text>
+    <text x="898" y="216" font-size="13" fill="#78716c">离线单元测试</text>
+  </g>
+
+  <!-- Quiet footer motto & date -->
+  <text x="64" y="266" font-size="13.5" fill="#57534e">跑得通的，抽象成低门槛工具与 Skill；跑不通的，把踩坑与边界如实记下来。</text>
+  <text x="1138" y="266" font-size="12" fill="#8c8478" text-anchor="end">2026-12</text>
 </svg>
